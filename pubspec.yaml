@@ -1,0 +1,56 @@
+
+  name: eyespark
+  description: EyeSpark — Smart Obstacle Detection Assistant for visually impaired users
+  publish_to: 'none'
+  version: 1.0.0+1
+
+  environment:
+    sdk: '>=3.0.0 <4.0.0'
+
+  dependencies:
+    flutter:
+      sdk: flutter
+
+    # BLE — ESP32 communication
+    flutter_reactive_ble: ^5.3.1
+
+    # Camera
+    camera: ^0.11.0
+
+    # Text to speech
+    flutter_tts: ^4.0.2
+
+    # HTTP client (Claude API)
+    http: ^1.2.0
+
+    # State management
+    provider: ^6.1.2
+
+    # Local storage
+    shared_preferences: ^2.2.3
+
+    # UUID
+    uuid: ^4.4.0
+
+    # Permissions
+    permission_handler: ^11.3.0
+
+    # Icons
+    cupertino_icons: ^1.0.6
+
+    # TFLite — offline object detection
+    tflite_flutter: ^0.12.1
+
+    # Image processing for TFLite input
+    image: ^4.1.7
+
+  dev_dependencies:
+    flutter_test:
+      sdk: flutter
+    flutter_lints: ^3.0.0
+
+  flutter:
+    uses-material-design: true
+    assets:
+      - assets/models/mobilenet_v1.tflite
+      - assets/models/labels.txt
